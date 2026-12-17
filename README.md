@@ -1,14 +1,16 @@
 # Gold-Trading-Dashboard
 
+> Python project: Gold-Trading-Dashboard
+
 ## About
 
-No description has been written yet.
+This is a Python project. A fuller description still needs to be written by the owner.
+
+## Tech stack
 
 - **Main language:** Python
-- **Origin:** This is an original repository.
-- **Last updated:** 2025-05-18
 
-## Files
+## Project structure
 
 - `__pycache__/`
 - `dashboard.py`
@@ -19,6 +21,14 @@ No description has been written yet.
 - `technical_analysis.py`
 - `telegram_bot.py`
 
+## Getting started
+
+Run instructions are not written yet. Check the files listed above.
+
 ## Status
 
-Work in progress. Add setup and usage steps here once they are confirmed.
+Last updated 2026-12-17.
+
+## License
+
+No license file yet.
